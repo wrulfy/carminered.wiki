@@ -5,7 +5,7 @@ This is basically where I'll put most of the documentation as to not make it dis
 
 ## Information Pages:
 These contain general information that can give a broad idea about the game, spoilers will be indicated if any.
-- **[Type Changes](https://github.com/wrulfy/carminered/wiki/Type-Changes)
+- **[Type Changes](https://github.com/wrulfy/carminered/wiki/Type-Changes):** Lists the pokemon that got type changes and what type(s) are now.
 
 ## Data Pages:
 These contain detailed information that might be considered a bit spoiler-y, look at your own discretion.
