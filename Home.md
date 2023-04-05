@@ -3,5 +3,7 @@ Welcome to the carminered wiki!
 
 This is basically where I'll put most of the documentation as to not make it discord dependant or so you don't need to download extra .txt or excels just to oogle at data (excels will still be provided for sorting and filtering)
 
-## Pages:
-- **[Moves](Moves):** Table with all the moves in the game, with a short description and effects.
+## Data Pages:
+These contain detailed information that might be considered a bit spoiler-y, look at your own discretion.
+- **[Moves](https://github.com/wrulfy/carminered/wiki/Moves):** Table with all the moves in the game, with a short description and effects.
+- **[Base Stats](https://github.com/wrulfy/carminered/wiki/Base-Stats):** Table with the Base Stats of all pokemon as well as their types, plus some extra info.
