@@ -15,4 +15,5 @@ These contain detailed information that might be considered a bit spoiler-y, loo
 - **[Moves](https://github.com/wrulfy/carminered/wiki/Moves):** Table with all the moves in the game, with a short description and effects.
 - **[Base Stats](https://github.com/wrulfy/carminered/wiki/Base-Stats):** Table with the Base Stats of all pokemon as well as their types, plus some extra info.
 - **[Stat Differences](https://github.com/wrulfy/carminered/wiki/Stat-Differences):** Table with just the differences between Carminered, and the original stats.
+- **[TM List](https://github.com/wrulfy/carminered/wiki/TM-List):** List of the TMs and HMs in the game, and their locations.
 - **[TM Compatibility](https://github.com/wrulfy/carminered/wiki/TM-Compatibility-Table):** Rather large table, detailing who can learn what TMs and HMs.
