@@ -1,0 +1,1864 @@
+Fomatted as code as it was the closest look to a txt, and because is more space-efficient
+
+Just Ctrl+F the pokemon you want to see what learns of when/how evolves.
+
+For the TM/HM learnset, check [the rather large table](https://github.com/wrulfy/carminered/wiki/TM-Compatibility-Table) or in `/data/pokemon/base_stats/` and find the proper pokemon there, to get a list of the TM moves
+
+```
+Bulbasaur:	
+	Evolutions: IVYSAUR at Level 16
+	Lv 1: TACKLE
+	Lv 1: GROWL
+	Lv 7: LEECH SEED
+	Lv 10: VINE WHIP
+	Lv 13: POISONPOWDER
+	Lv 16: HEADBUTT
+	Lv 19: ACID
+	Lv 22: RAZOR LEAF
+	
+Ivysaur:	
+	Evolutions: VENUSAUR at Level 32
+	Lv 1: POISONPOWDER
+	Lv 1: VINE WHIP
+	Lv 1: LEECH SEED
+	Lv 1: HEADBUTT
+	Lv 20: ACID
+	Lv 24: RAZOR LEAF
+	Lv 28: GROWTH
+	Lv 32: THRASH
+	Lv 36: SLUDGE
+	Lv 40: BIND
+	
+Venusaur:	
+	Evolutions: none
+	Lv 1: ACID
+	Lv 1: RAZOR LEAF
+	Lv 1: GROWTH
+	Lv 1: THRASH
+	Lv 37: SLUDGE
+	Lv 42: BIND
+	Lv 47: SLEEP POWDER
+	Lv 52: EARTHQUAKE
+	Lv 57: TOXIC
+	Lv 62: SOLARBEAM
+	
+Charmander:	
+	Evolutions: CHARMELEON at Level 16
+	Lv 1: SCRATCH
+	Lv 1: GROWL
+	Lv 7: RAGE
+	Lv 10: EMBER
+	Lv 13: LEER
+	Lv 16: STOMP
+	Lv 19: PECK
+	Lv 22: FIRE PUNCH
+	
+Charmeleon:	
+	Evolutions: CHARIZARD at Level 32
+	Lv 1: RAGE
+	Lv 1: EMBER
+	Lv 1: LEER
+	Lv 1: STOMP
+	Lv 20: PECK
+	Lv 24: FIRE PUNCH
+	Lv 28: SHARPEN
+	Lv 32: SLASH
+	Lv 36: RAZOR WIND
+	Lv 40: FIRE SPIN
+	
+Charizard:	
+	Evolutions: none
+	Lv 1: PECK
+	Lv 1: FIRE PUNCH
+	Lv 1: SHARPEN
+	Lv 1: SLASH
+	Lv 37: FLY
+	Lv 42: FIRE SPIN
+	Lv 47: AGILITY
+	Lv 52: DRAGON RAGE
+	Lv 57: SKY ATTACK
+	Lv 62: FIRE BLAST
+	
+Squirtle:	
+	Evolutions: WARTORTLE at Level 16
+	Lv 1: POUND
+	Lv 1: TAIL WHIP
+	Lv 7: BUBBLE
+	Lv 10: DEFENSE CURL
+	Lv 13: WATER GUN
+	Lv 16: BITE
+	Lv 19: ROCK THROW
+	Lv 22: WITHDRAW
+	
+Wartortle:	
+	Evolutions: BLASTOISE at Level 32
+	Lv 1: BUBBLE
+	Lv 1: WATER GUN
+	Lv 1: DEFENSE CURL
+	Lv 1: BITE
+	Lv 20: ROCK THROW
+	Lv 24: WITHDRAW
+	Lv 28: BIDE
+	Lv 32: SKULL BASH
+	Lv 36: BARRAGE
+	Lv 40: CLAMP
+	
+Blastoise:	
+	Evolutions: none
+	Lv 1: ROCK THROW
+	Lv 1: WITHDRAW
+	Lv 1: BIDE
+	Lv 1: SKULL BASH
+	Lv 37: BARRAGE
+	Lv 42: CLAMP
+	Lv 47: BARRIER
+	Lv 52: JUMP KICK
+	Lv 57: ROCK SLIDE
+	Lv 62: HYDRO PUMP
+	
+Caterpie:	
+	Evolutions: METAPOD at Level 7
+	Lv 1: TACKLE
+	Lv 4: STRING SHOT
+	
+Metapod:	
+	Evolutions: BUTTERFREE at Level 10
+	Lv 1: DEFENSE CURL
+	Lv 1: TACKLE
+	Lv 1: STRING SHOT
+	Lv 1: HARDEN
+	Lv 7: HARDEN
+	Lv 13: BARRIER
+	
+Butterfree:	
+	Evolutions: none
+	Lv 1: TACKLE
+	Lv 1: HARDEN
+	Lv 1: STRING SHOT
+	Lv 10: PSYBEAM
+	Lv 12: POISONPOWDER
+	Lv 14: WING ATTACK
+	Lv 16: STUN SPORE
+	Lv 18: SLEEP POWDER
+	Lv 21: LEECH LIFE
+	Lv 24: SUPERSONIC
+	Lv 28: RAZOR WIND
+	Lv 32: PSYCHIC
+	Lv 37: CONSTRICT
+	Lv 43: AMNESIA
+	
+Weedle:	
+	Evolutions: KAKUNA at Level 7
+	Lv 1: POISON STING
+	Lv 4: STRING SHOT
+	
+Kakuna:	
+	Evolutions: BEEDRILL at Level 10
+	Lv 1: DEFENSE CURL
+	Lv 1: POISON STING
+	Lv 1: STRING SHOT
+	Lv 1: HARDEN
+	Lv 7: HARDEN
+	Lv 13: BARRIER
+	
+Beedrill:	
+	Evolutions: none
+	Lv 1: HARDEN
+	Lv 1: STRING SHOT
+	Lv 1: POISON STING
+	Lv 10: HORN ATTACK
+	Lv 12: FOCUS ENERGY
+	Lv 14: RAGE
+	Lv 16: PIN MISSILE
+	Lv 18: SWORDS DANCE
+	Lv 21: HAZE
+	Lv 24: AGILITY
+	Lv 28: FURY ATTACK
+	Lv 32: TWINEEDLE
+	Lv 37: SLUDGE
+	Lv 43: HORN DRILL
+	
+Pidgey:	
+	Evolutions: PIDGEOTTO at Level 18
+	Lv 1: TACKLE
+	Lv 5: SAND-ATTACK
+	Lv 8: PECK
+	Lv 11: QUICK ATTACK
+	Lv 15: GROWL
+	Lv 19: WHIRLWIND
+	Lv 22: WING ATTACK
+	
+Pidgeotto:	
+	Evolutions: PIDGEOT at Level 36
+	Lv 1: SAND-ATTACK
+	Lv 1: PECK
+	Lv 1: QUICK ATTACK
+	Lv 1: GROWL
+	Lv 20: WHIRLWIND
+	Lv 24: WING ATTACK
+	Lv 28: SWIFT
+	Lv 32: AGILITY
+	Lv 36: FLY
+	Lv 40: SOFTBOILED
+	
+Pidgeot:	
+	Evolutions: none
+	Lv 1: WHIRLWIND
+	Lv 1: SWIFT
+	Lv 1: AGILITY
+	Lv 1: FLY
+	Lv 41: SOFTBOILED
+	Lv 46: DOUBLE-EDGE
+	Lv 51: MIRROR MOVE
+	Lv 57: SKY ATTACK
+	
+Rattata:	
+	Evolutions: RATICATE at Level 19
+	Lv 1: TACKLE
+	Lv 1: TAIL WHIP
+	Lv 7: QUICK ATTACK
+	Lv 12: FOCUS ENERGY
+	Lv 16: BITE
+	Lv 20: SHARPEN
+	Lv 24: SCREECH
+	
+Raticate:	
+	Evolutions: none
+	Lv 1: TAIL WHIP
+	Lv 1: QUICK ATTACK
+	Lv 1: FOCUS ENERGY
+	Lv 1: BITE
+	Lv 22: SHARPEN
+	Lv 26: SCREECH
+	Lv 31: HYPER FANG
+	Lv 37: FURY SWIPES
+	Lv 44: SUPER FANG
+	
+Spearow:	
+	Evolutions: FEAROW at Level 22
+	Lv 1: GROWL
+	Lv 1: PECK
+	Lv 6: GUST
+	Lv 10: LEER
+	Lv 14: MIRROR MOVE
+	Lv 19: FURY ATTACK
+	Lv 23: HEADBUTT
+	
+Fearow:	
+	Evolutions: none
+	Lv 1: GUST
+	Lv 1: LEER
+	Lv 1: MIRROR MOVE
+	Lv 1: FURY ATTACK
+	Lv 25: HEADBUTT
+	Lv 29: FURY SWIPES
+	Lv 34: DRILL PECK
+	Lv 39: AGILITY
+	Lv 45: SLUDGE
+	
+Ekans:	
+	Evolutions: ARBOK at Level 24
+	Lv 1: POISON STING
+	Lv 1: TAIL WHIP
+	Lv 8: WRAP
+	Lv 12: BITE
+	Lv 16: ACID
+	Lv 20: GUST
+	Lv 23: GLARE
+	Lv 26: HAZE
+	
+Arbok:	
+	Evolutions: none
+	Lv 1: ACID
+	Lv 1: WRAP
+	Lv 1: GUST
+	Lv 1: GLARE
+	Lv 28: HAZE
+	Lv 33: ROAR
+	Lv 38: SLAM
+	Lv 44: TOXIC
+	Lv 50: HYPER FANG
+	
+Pikachu:	
+	Evolutions: RAICHU at Level 32
+	Evolutions: RAICHU with THUNDERSTONE
+	Lv 1: GROWL
+	Lv 1: THUNDERSHOCK
+	Lv 7: TAIL WHIP
+	Lv 11: QUICK ATTACK
+	Lv 16: THUNDER WAVE
+	Lv 20: THUNDERPUNCH
+	Lv 24: DOUBLE TEAM
+	Lv 27: SWIFT
+	Lv 31: AGILITY
+	Lv 35: THUNDERBOLT
+	Lv 39: LIGHT SCREEN
+	
+Raichu:	
+	Evolutions: none
+	Lv 1: GROWL
+	Lv 1: TAIL WHIP
+	Lv 1: THUNDERSHOCK
+	Lv 13: THUNDER WAVE
+	Lv 20: MEGA PUNCH
+	Lv 27: THUNDERPUNCH
+	Lv 34: SLAM
+	Lv 41: LIGHT SCREEN
+	Lv 48: MEGA KICK
+	Lv 55: THUNDER
+	
+Sandshrew:	
+	Evolutions: SANDSLASH at Level 24
+	Lv 1: SCRATCH
+	Lv 1: SAND-ATTACK
+	Lv 8: DEFENSE CURL
+	Lv 12: POISON STING
+	Lv 16: DIG
+	Lv 20: SWIFT
+	Lv 23: VICEGRIP
+	Lv 26: FURY SWIPES
+	
+Sandslash:	
+	Evolutions: none
+	Lv 1: DIG
+	Lv 1: POISON STING
+	Lv 1: SWIFT
+	Lv 1: VICEGRIP
+	Lv 28: FURY SWIPES
+	Lv 33: SLASH
+	Lv 38: SHARPEN
+	Lv 44: TWINEEDLE
+	Lv 50: EARTHQUAKE
+	
+NidoranF:	
+	Evolutions: NIDORINA at Level 16
+	Lv 1: GROWL
+	Lv 1: SCRATCH
+	Lv 5: POISON STING
+	Lv 8: BITE
+	Lv 11: TAIL WHIP
+	Lv 14: DOUBLE KICK
+	Lv 18: SMOG
+	Lv 22: FURY SWIPES
+	
+Nidorina:	
+	Evolutions: NIDOQUEEN at Level 38
+	Evolutions: NIDOQUEEN with MOON STONE
+	Lv 1: POISON STING
+	Lv 1: BITE
+	Lv 1: TAIL WHIP
+	Lv 1: DOUBLE KICK
+	Lv 20: SMOG
+	Lv 25: FURY SWIPES
+	Lv 29: POISON GAS
+	Lv 34: HYPER FANG
+	Lv 38: TOXIC
+	Lv 43: SUPER FANG
+	
+Nidoqueen:	
+	Evolutions: none
+	Lv 1: POISON STING
+	Lv 1: BITE
+	Lv 1: TAIL WHIP
+	Lv 1: DOUBLE KICK
+	Lv 23: BODY SLAM
+	Lv 33: SLUDGE
+	Lv 43: EARTHQUAKE
+	Lv 53: HI JUMP KICK
+	
+Nidoranm:	
+	Evolutions: NIDORINO at Level 16
+	Lv 1: LEER
+	Lv 1: TACKLE
+	Lv 5: POISON STING
+	Lv 8: HORN ATTACK
+	Lv 11: FOCUS ENERGY
+	Lv 14: DOUBLE KICK
+	Lv 18: SMOG
+	Lv 22: FURY ATTACK
+	
+Nidorino:	
+	Evolutions: NIDOKING at Level 39
+	Evolutions: NIDOKING with MOON STONE
+	Lv 1: POISON STING
+	Lv 1: HORN ATTACK
+	Lv 1: FOCUS ENERGY
+	Lv 1: DOUBLE KICK
+	Lv 20: SMOG
+	Lv 25: DIG
+	Lv 29: POISON GAS
+	Lv 34: FURY ATTACK
+	Lv 38: TOXIC
+	Lv 43: HORN DRILL
+	
+Nidoking:	
+	Evolutions: none
+	Lv 1: POISON STING
+	Lv 1: HORN ATTACK
+	Lv 1: FOCUS ENERGY
+	Lv 1: DOUBLE KICK
+	Lv 23: THRASH
+	Lv 33: SLUDGE
+	Lv 43: EARTHQUAKE
+	Lv 53: GUILLOTINE
+	
+Clefairy:	
+	Evolutions: CLEFABLE at Level 34
+	Evolutions: CLEFABLE with MOON STONE
+	Lv 1: POUND
+	Lv 1: GROWL
+	Lv 1: METRONOME
+	Lv 13: SING
+	Lv 17: DOUBLESLAP
+	Lv 21: WING ATTACK
+	Lv 25: MINIMIZE
+	Lv 29: DEFENSE CURL
+	Lv 32: SCREECH
+	Lv 36: RAZOR WIND
+	
+Clefable:	
+	Evolutions: none
+	Lv 1: LICK
+	Lv 1: DOUBLESLAP
+	Lv 1: METRONOME
+	Lv 1: SING
+	Lv 20: SCREECH
+	Lv 28: WING ATTACK
+	Lv 36: LIGHT SCREEN
+	Lv 44: SOFTBOILED
+	Lv 52: NIGHT SHADE
+	Lv 60: SPLASH
+	
+Vulpix:	
+	Evolutions: NINETALES at Level 33
+	Evolutions: NINETALES with FIRE STONE
+	Lv 1: LEER
+	Lv 1: EMBER
+	Lv 10: LICK
+	Lv 16: QUICK ATTACK
+	Lv 22: PSYBEAM
+	Lv 28: FIRE SPIN
+	Lv 33: CONFUSE RAY
+	Lv 37: HYPNOSIS
+	
+Ninetales:	
+	Evolutions: none
+	Lv 1: EMBER
+	Lv 1: LICK
+	Lv 1: PSYBEAM
+	Lv 1: QUICK ATTACK
+	Lv 18: FIRE SPIN
+	Lv 25: DREAM EATER
+	Lv 32: PSYCHIC
+	Lv 39: HYPNOSIS
+	Lv 46: FLAMETHROWER
+	Lv 53: NIGHT SHADE
+	
+Jigglypuff:	
+	Evolutions: WIGGLYTUFF at Level 30
+	Evolutions: WIGGLYTUFF with MOON STONE
+	Lv 1: GROWL
+	Lv 1: POUND
+	Lv 1: SING
+	Lv 9: DISABLE
+	Lv 13: DEFENSE CURL
+	Lv 17: DOUBLESLAP
+	Lv 21: BIDE
+	Lv 24: BODY SLAM
+	Lv 27: SCREECH
+	Lv 30: REST
+	Lv 33: DOUBLE-EDGE
+	
+Wigglytuff:	
+	Evolutions: none
+	Lv 1: DOUBLESLAP
+	Lv 1: DEFENSE CURL
+	Lv 1: DISABLE
+	Lv 1: SING
+	Lv 13: BODY SLAM
+	Lv 20: REST
+	Lv 27: SCREECH
+	Lv 34: DOUBLE-EDGE
+	Lv 41: SUPERSONIC
+	Lv 48: SELFDESTRUCT
+	
+Zubat:	
+	Evolutions: GOLBAT at Level 23
+	Lv 1: POISON STING
+	Lv 1: ABSORB
+	Lv 9: BITE
+	Lv 12: SUPERSONIC
+	Lv 15: HAZE
+	Lv 18: WING ATTACK
+	Lv 21: LEECH LIFE
+	Lv 24: HYPER FANG
+	
+Golbat:	
+	Evolutions: none
+	Lv 1: SUPERSONIC
+	Lv 1: HAZE
+	Lv 1: WING ATTACK
+	Lv 1: LEECH LIFE
+	Lv 23: LICK
+	Lv 27: HYPER FANG
+	Lv 31: SMOG
+	Lv 35: RAZOR WIND
+	Lv 40: CONFUSE RAY
+	Lv 45: SUPER FANG
+	Lv 51: TOXIC
+	
+Oddish:	
+	Evolutions: GLOOM at Level 21
+	Lv 1: ABSORB
+	Lv 8: GROWL
+	Lv 11: ACID
+	Lv 14: POISONPOWDER
+	Lv 17: STUN SPORE
+	Lv 20: PETAL DANCE
+	Lv 23: SCREECH
+	
+Gloom:	
+	Evolutions: VILEPLUME at Level 42
+	Evolutions: VILEPLUME with LEAF STONE
+	Lv 1: POISONPOWDER
+	Lv 1: STUN SPORE
+	Lv 1: PETAL DANCE
+	Lv 1: ACID
+	Lv 25: SCREECH
+	Lv 30: SING
+	Lv 34: MEGA DRAIN
+	Lv 38: SLUDGE
+	Lv 43: RECOVER
+	Lv 47: SOLARBEAM
+	
+Vileplume:	
+	Evolutions: none
+	Lv 1: ACID
+	Lv 1: SING
+	Lv 1: SCREECH
+	Lv 1: PETAL DANCE
+	Lv 24: SMOG
+	Lv 32: PSYCHIC
+	Lv 40: SLUDGE
+	Lv 48: SOLARBEAM
+	Lv 56: RECOVER
+	
+Paras:	
+	Evolutions: PARASECT at Level 35
+	Lv 1: STRING SHOT
+	Lv 1: SCRATCH
+	Lv 1: STUN SPORE
+	Lv 15: ABSORB
+	Lv 19: SLEEP POWDER
+	Lv 23: LEECH LIFE
+	Lv 27: CUT
+	Lv 32: SLASH
+	Lv 36: LEECH SEED
+	
+Parasect:	
+	Evolutions: none
+	Lv 1: CUT
+	Lv 1: LEECH LIFE
+	Lv 1: SLEEP POWDER
+	Lv 1: SLASH
+	Lv 37: FURY SWIPES
+	Lv 41: CONSTRICT
+	Lv 45: SPORE
+	Lv 50: EARTHQUAKE
+	Lv 55: CRABHAMMER
+	Lv 61: GUILLOTINE
+	
+Venonat:	
+	Evolutions: VENOMOTH at Level 31
+	Lv 1: TACKLE
+	Lv 1: STRING SHOT
+	Lv 1: DISABLE
+	Lv 11: CONFUSION
+	Lv 15: POISONPOWDER
+	Lv 19: LEECH LIFE
+	Lv 24: STUN SPORE
+	Lv 27: PSYBEAM
+	Lv 32: HYPNOSIS
+	
+Venomoth:	
+	Evolutions: none
+	Lv 1: POISONPOWDER
+	Lv 1: STUN SPORE
+	Lv 1: PSYBEAM
+	Lv 1: LEECH LIFE
+	Lv 31: WING ATTACK
+	Lv 34: HYPNOSIS
+	Lv 37: PSYCHIC
+	Lv 41: CONSTRICT
+	Lv 46: AMNESIA
+	Lv 51: PSYWAVE
+	
+Diglett:	
+	Evolutions: DUGTRIO at Level 26
+	Lv 1: SAND-ATTACK
+	Lv 1: GROWL
+	Lv 10: SCRATCH
+	Lv 15: DIG
+	Lv 19: SHARPEN
+	Lv 24: HEADBUTT
+	Lv 28: FURY SWIPES
+	
+Dugtrio:	
+	Evolutions: none
+	Lv 1: GROWL
+	Lv 1: HEADBUTT
+	Lv 1: DIG
+	Lv 1: SHARPEN
+	Lv 26: TRI ATTACK
+	Lv 30: FURY SWIPES
+	Lv 34: SLASH
+	Lv 39: EARTHQUAKE
+	Lv 43: BARRAGE
+	Lv 49: FISSURE
+	
+Meowth:	
+	Evolutions: PERSIAN at Level 28
+	Lv 1: SCRATCH
+	Lv 1: LEER
+	Lv 11: BITE
+	Lv 16: SHARPEN
+	Lv 20: DIG
+	Lv 25: PAY DAY
+	Lv 30: FURY SWIPES
+	
+Persian:	
+	Evolutions: none
+	Lv 1: BITE
+	Lv 1: DIG
+	Lv 1: PAY DAY
+	Lv 1: SHARPEN
+	Lv 28: SWIFT
+	Lv 32: FURY SWIPES
+	Lv 35: SCREECH
+	Lv 39: SLASH
+	Lv 43: ROAR
+	Lv 47: EARTHQUAKE
+	Lv 52: HYPNOSIS
+	
+Psyduck:	
+	Evolutions: GOLDUCK at Level 33
+	Lv 1: SCRATCH
+	Lv 1: WATER GUN
+	Lv 15: TAIL WHIP
+	Lv 20: CONFUSION
+	Lv 25: DISABLE
+	Lv 30: BUBBLEBEAM
+	Lv 35: PSYBEAM
+	
+Golduck:	
+	Evolutions: none
+	Lv 1: TAIL WHIP
+	Lv 1: CONFUSION
+	Lv 1: DISABLE
+	Lv 1: BUBBLEBEAM
+	Lv 36: PSYBEAM
+	Lv 40: ROAR
+	Lv 45: FURY SWIPES
+	Lv 50: HYDRO PUMP
+	Lv 56: KARATE CHOP
+	
+Mankey:	
+	Evolutions: PRIMEAPE at Level 28
+	Lv 1: SCRATCH
+	Lv 1: LEER
+	Lv 11: LOW KICK
+	Lv 16: FOCUS ENERGY
+	Lv 20: DIG
+	Lv 25: SEISMIC TOSS
+	Lv 30: KARATE CHOP
+	
+Primeape:	
+	Evolutions: none
+	Lv 1: FOCUS ENERGY
+	Lv 1: LOW KICK
+	Lv 1: DIG
+	Lv 1: SEISMIC TOSS
+	Lv 28: RAGE
+	Lv 32: KARATE CHOP
+	Lv 35: FURY SWIPES
+	Lv 39: THRASH
+	Lv 43: MEDITATE
+	Lv 47: DIZZY PUNCH
+	Lv 52: EARTHQUAKE
+	
+Growlithe:	
+	Evolutions: ARCANINE at Level 43
+	Evolutions: ARCANINE with FIRE STONE
+	Lv 1: BITE
+	Lv 1: GROWL
+	Lv 1: EMBER
+	Lv 17: GUST
+	Lv 21: LEER
+	Lv 25: SMOKESCREEN
+	Lv 29: TAKE DOWN
+	Lv 33: SLAM
+	Lv 37: AGILITY
+	Lv 42: FLAMETHROWER
+	
+Arcanine:	
+	Evolutions: none
+	Lv 1: GROWL
+	Lv 1: EMBER
+	Lv 1: GUST
+	Lv 1: LEER
+	Lv 24: WHIRLWIND
+	Lv 33: SMOKESCREEN
+	Lv 42: TAKE DOWN
+	Lv 51: DRAGON RAGE
+	Lv 60: FIRE BLAST
+	
+Poliwag:	
+	Evolutions: POLIWHIRL at Level 23
+	Lv 1: BUBBLE
+	Lv 8: HYPNOSIS
+	Lv 12: WATER GUN
+	Lv 16: DOUBLESLAP
+	Lv 20: BUBBLEBEAM
+	Lv 24: BODY SLAM
+	Lv 27: AMNESIA
+	
+Poliwhirl:	
+	Evolutions: POLIWRATH at Level 40
+	Evolutions: POLIWRATH with WATER STONE
+	Lv 1: WATER GUN
+	Lv 1: DOUBLESLAP
+	Lv 1: HYPNOSIS
+	Lv 1: BUBBLEBEAM
+	Lv 23: DOUBLE KICK
+	Lv 26: BODY SLAM
+	Lv 30: AMNESIA
+	Lv 33: WATERFALL
+	Lv 36: ICE PUNCH
+	Lv 39: COMET PUNCH
+	Lv 42: MEDITATE
+	
+Poliwrath:	
+	Evolutions: none
+	Lv 1: BUBBLEBEAM
+	Lv 1: DOUBLE KICK
+	Lv 1: AMNESIA
+	Lv 1: BODY SLAM
+	Lv 30: WATERFALL
+	Lv 37: COMET PUNCH
+	Lv 44: MEDITATE
+	Lv 51: HYDRO PUMP
+	Lv 58: DIZZY PUNCH
+	
+Abra:	
+	Evolutions: KADABRA at Level 17
+	Lv 1: TELEPORT
+	Lv 12: POUND
+	
+Kadabra:	
+	Evolutions: ALAKAZAM at Level 35
+	Lv 1: TELEPORT
+	Lv 1: POUND
+	Lv 17: KINESIS
+	Lv 20: DOUBLESLAP
+	Lv 24: DISABLE
+	Lv 28: PSYBEAM
+	Lv 32: SONICBOOM
+	Lv 36: RECOVER
+	
+Alakazam:	
+	Evolutions: none
+	Lv 1: DOUBLESLAP
+	Lv 1: PSYBEAM
+	Lv 1: DISABLE
+	Lv 1: SONICBOOM
+	Lv 37: RECOVER
+	Lv 42: PSYCHIC
+	Lv 47: GROWTH
+	Lv 52: REFLECT
+	Lv 57: PSYWAVE
+	
+Machop:	
+	Evolutions: MACHOKE at Level 25
+	Lv 1: LOW KICK
+	Lv 1: MEDITATE
+	Lv 14: SEISMIC TOSS
+	Lv 17: ROLLING KICK
+	Lv 20: MEGA PUNCH
+	Lv 23: FOCUS ENERGY
+	Lv 26: SUBMISSION
+	
+Machoke:	
+	Evolutions: MACHAMP at Level 37
+	Lv 1: SEISMIC TOSS
+	Lv 1: ROLLING KICK
+	Lv 1: MEGA PUNCH
+	Lv 1: FOCUS ENERGY
+	Lv 27: SUBMISSION
+	Lv 31: SLAM
+	Lv 35: COUNTER
+	Lv 39: KARATE CHOP
+	
+Machamp:	
+	Evolutions: none
+	Lv 1: FOCUS ENERGY
+	Lv 1: SUBMISSION
+	Lv 1: SLAM
+	Lv 1: COUNTER
+	Lv 37: STRENGTH
+	Lv 42: KARATE CHOP
+	Lv 47: MEGA KICK
+	Lv 52: ROAR
+	Lv 57: HI JUMP KICK
+	
+Bellsprout:	
+	Evolutions: WEEPINBELL at Level 21
+	Lv 1: WRAP
+	Lv 8: GROWTH
+	Lv 11: VINE WHIP
+	Lv 14: POISONPOWDER
+	Lv 17: ACID
+	Lv 20: SLEEP POWDER
+	Lv 23: STUN SPORE
+	
+Weepinbell:	
+	Evolutions: VICTREEBEL at Level 41
+	Evolutions: VICTREEBEL with LEAF STONE
+	Lv 1: WRAP
+	Lv 1: ACID
+	Lv 1: VINE WHIP
+	Lv 1: SLEEP POWDER
+	Lv 25: STUN SPORE
+	Lv 30: SMOG
+	Lv 34: RAZOR LEAF
+	Lv 38: LEECH LIFE
+	Lv 43: POISON GAS
+	Lv 47: TOXIC
+	
+Victreebel:	
+	Evolutions: none
+	Lv 1: VINE WHIP
+	Lv 1: LEECH LIFE
+	Lv 1: STUN SPORE
+	Lv 1: SMOG
+	Lv 24: CUT
+	Lv 32: CONSTRICT
+	Lv 40: RAZOR LEAF
+	Lv 48: TOXIC
+	Lv 56: POISON GAS
+Tentacool:	
+	Evolutions: TENTACRUEL at Level 30
+	Lv 1: POISON STING
+	Lv 1: WRAP
+	Lv 12: WATER GUN
+	Lv 16: SUPERSONIC
+	Lv 21: ACID
+	Lv 26: BUBBLEBEAM
+	Lv 31: SCREECH
+	Lv 35: ACID ARMOR
+	
+Tentacruel:	
+	Evolutions: none
+	Lv 1: WATER GUN
+	Lv 1: SUPERSONIC
+	Lv 1: ACID
+	Lv 1: BUBBLEBEAM
+	Lv 32: SCREECH
+	Lv 37: ACID ARMOR
+	Lv 42: SLUDGE
+	Lv 48: HYDRO PUMP
+	Lv 53: CONSTRICT
+	Lv 60: POISON GAS
+	
+Geodude:	
+	Evolutions: GRAVELER at Level 28
+	Lv 1: TACKLE
+	Lv 1: HARDEN
+	Lv 11: ROCK THROW
+	Lv 14: BIDE
+	Lv 17: DIG
+	Lv 20: MEGA PUNCH
+	Lv 23: BARRAGE
+	Lv 26: SELFDESTRUCT
+	Lv 29: REST
+	
+Graveler:	
+	Evolutions: GOLEM at Level 41
+	Lv 1: DIG
+	Lv 1: MEGA PUNCH
+	Lv 1: BARRAGE
+	Lv 1: SELFDESTRUCT
+	Lv 30: REST
+	Lv 34: FIRE PUNCH
+	Lv 38: EGG BOMB
+	Lv 42: EXPLOSION
+	
+Golem:	
+	Evolutions: none
+	Lv 1: SELFDESTRUCT
+	Lv 1: REST
+	Lv 1: EGG BOMB
+	Lv 1: FIRE PUNCH
+	Lv 44: EXPLOSION
+	Lv 49: BARRIER
+	Lv 54: ROCK SLIDE
+	Lv 59: DIZZY PUNCH
+	
+Ponyta:	
+	Evolutions: RAPIDASH at Level 40
+	Lv 1: QUICK ATTACK
+	Lv 1: TAIL WHIP
+	Lv 11: EMBER
+	Lv 15: GROWL
+	Lv 21: STOMP
+	Lv 26: DOUBLE KICK
+	Lv 31: SMOKESCREEN
+	Lv 36: TAKE DOWN
+	Lv 41: HYPNOSIS
+	
+Rapidash:	
+	Evolutions: none
+	Lv 1: STOMP
+	Lv 1: TAKE DOWN
+	Lv 1: SMOKESCREEN
+	Lv 1: DOUBLE KICK
+	Lv 40: DRILL PECK
+	Lv 44: HYPNOSIS
+	Lv 48: FIRE BLAST
+	Lv 53: TWINEEDLE
+	Lv 60: AGILITY
+	
+Slowpoke:	
+	Evolutions: SLOWBRO at Level 37
+	Lv 1: DEFENSE CURL
+	Lv 1: CONFUSION
+	Lv 1: DISABLE
+	Lv 14: WATER GUN
+	Lv 18: GROWL
+	Lv 23: PSYBEAM
+	Lv 27: HEADBUTT
+	Lv 32: BUBBLEBEAM
+	Lv 36: REST
+	Lv 40: PSYCHIC
+	
+Slowbro:	
+	Evolutions: none
+	Lv 1: BUBBLEBEAM
+	Lv 1: PSYBEAM
+	Lv 1: HEADBUTT
+	Lv 1: REST
+	Lv 37: WITHDRAW
+	Lv 41: PSYCHIC
+	Lv 45: AMNESIA
+	Lv 50: HYDRO PUMP
+	Lv 56: RECOVER
+	
+Magnemite:	
+	Evolutions: MAGNETON at Level 30
+	Lv 1: TACKLE
+	Lv 1: THUNDERSHOCK
+	Lv 10: LEER
+	Lv 13: FLASH
+	Lv 17: ROCK THROW
+	Lv 21: SONICBOOM
+	Lv 25: SWIFT
+	Lv 29: SUPERSONIC
+	Lv 32: THUNDERBOLT
+	
+Magneton:	
+	Evolutions: none
+	Lv 1: SWIFT
+	Lv 1: SONICBOOM
+	Lv 1: ROCK THROW
+	Lv 1: SUPERSONIC
+	Lv 30: TRI ATTACK
+	Lv 33: THUNDERBOLT
+	Lv 38: EGG BOMB
+	Lv 43: THUNDER WAVE
+	Lv 49: SCREECH
+	Lv 54: THUNDER
+	
+Farfetchd:	
+	Evolutions: none
+	Lv 1: SAND-ATTACK
+	Lv 1: ROAR
+	Lv 1: PECK
+	Lv 14: AGILITY
+	Lv 18: BONE CLUB
+	Lv 22: CUT
+	Lv 26: WING ATTACK
+	Lv 30: SWORDS DANCE
+	Lv 34: BONEMERANG
+	Lv 39: SLASH
+	Lv 43: DRILL PECK
+	Lv 47: SOFTBOILED
+	Lv 53: FISSURE
+	
+Doduo:	
+	Evolutions: DODRIO at Level 31
+	Lv 1: GROWL
+	Lv 1: PECK
+	Lv 12: QUICK ATTACK
+	Lv 17: LOW KICK
+	Lv 22: RAGE
+	Lv 26: FURY ATTACK
+	Lv 30: THRASH
+	Lv 34: AGILITY
+	
+Dodrio:	
+	Evolutions: none
+	Lv 1: QUICK ATTACK
+	Lv 1: THRASH
+	Lv 1: FURY ATTACK
+	Lv 1: LOW KICK
+	Lv 31: TRI ATTACK
+	Lv 36: AGILITY
+	Lv 42: DRILL PECK
+	Lv 48: JUMP KICK
+	Lv 54: MEGA KICK
+	
+Seel:	
+	Evolutions: DEWGONG at Level 34
+	Lv 1: GROWL
+	Lv 1: DOUBLESLAP
+	Lv 16: MIST
+	Lv 21: LICK
+	Lv 25: BUBBLEBEAM
+	Lv 28: HEADBUTT
+	Lv 32: AURORA BEAM
+	Lv 36: REST
+	
+Dewgong:	
+	Evolutions: none
+	Lv 1: LICK
+	Lv 1: BUBBLEBEAM
+	Lv 1: HEADBUTT
+	Lv 1: AURORA BEAM
+	Lv 34: DRILL PECK
+	Lv 38: REST
+	Lv 42: DOUBLE-EDGE
+	Lv 47: BLIZZARD
+	Lv 54: HORN DRILL
+	
+Grimer:	
+	Evolutions: MUK at Level 38
+	Lv 1: POUND
+	Lv 1: DISABLE
+	Lv 1: ACID
+	Lv 15: LICK
+	Lv 18: HARDEN
+	Lv 22: POISONPOWDER
+	Lv 26: SMOG
+	Lv 30: SCREECH
+	Lv 34: MINIMIZE
+	Lv 37: SLUDGE
+	
+Muk:	
+	Evolutions: none
+	Lv 1: SMOG
+	Lv 1: MINIMIZE
+	Lv 1: SCREECH
+	Lv 1: SLUDGE
+	Lv 38: THUNDERPUNCH
+	Lv 42: ACID ARMOR
+	Lv 47: CONFUSE RAY
+	Lv 51: TOXIC
+	Lv 57: POISON GAS
+	
+Shellder:	
+	Evolutions: CLOYSTER at Level 37
+	Evolutions: CLOYSTER with WATER STONE
+	Lv 1: TACKLE
+	Lv 1: HARDEN
+	Lv 1: WATER GUN
+	Lv 11: SUPERSONIC
+	Lv 16: AURORA BEAM
+	Lv 20: WITHDRAW
+	Lv 24: LEER
+	Lv 28: BARRIER
+	Lv 33: SPIKE CANNON
+	Lv 38: CLAMP
+	
+Cloyster:	
+	Evolutions: none
+	Lv 1: SUPERSONIC
+	Lv 1: AURORA BEAM
+	Lv 1: WITHDRAW
+	Lv 1: BARRIER
+	Lv 26: PIN MISSILE
+	Lv 32: SPIKE CANNON
+	Lv 39: CLAMP
+	Lv 46: BARRAGE
+	Lv 53: FURY ATTACK
+	Lv 60: BLIZZARD
+	
+Gastly:	
+	Evolutions: HAUNTER at Level 25
+	Lv 1: LICK
+	Lv 1: FOCUS ENERGY
+	Lv 14: HAZE
+	Lv 17: SCREECH
+	Lv 20: MIST
+	Lv 23: HYPNOSIS
+	Lv 26: SMOG
+	
+Haunter:	
+	Evolutions: GENGAR at Level 39
+	Lv 1: HAZE
+	Lv 1: SCREECH
+	Lv 1: MIST
+	Lv 1: HYPNOSIS
+	Lv 27: SMOG
+	Lv 31: DREAM EATER
+	Lv 35: SUPERSONIC
+	Lv 39: POISON GAS
+	Lv 43: CONFUSE RAY
+	
+Gengar:	
+	Evolutions: none
+	Lv 1: SMOG
+	Lv 1: DREAM EATER
+	Lv 1: SUPERSONIC
+	Lv 1: POISON GAS
+	Lv 39: DOUBLE TEAM
+	Lv 44: CONFUSE RAY
+	Lv 49: SMOKESCREEN
+	Lv 54: DISABLE
+	Lv 59: NIGHT SHADE
+	
+Onix:	
+	Evolutions: none
+	Lv 1: TACKLE
+	Lv 1: HARDEN
+	Lv 1: WRAP
+	Lv 1: ROCK THROW
+	Lv 21: GUST
+	Lv 25: RAGE
+	Lv 29: ROAR
+	Lv 33: STRENGTH
+	Lv 37: SLAM
+	Lv 41: DIG
+	Lv 47: ROCK SLIDE
+	Lv 52: GLARE
+	Lv 57: DRAGON RAGE
+	
+Drowzee:	
+	Evolutions: HYPNO at Level 27
+	Lv 1: HYPNOSIS
+	Lv 1: POUND
+	Lv 13: CONFUSION
+	Lv 16: DISABLE
+	Lv 20: POISONPOWDER
+	Lv 24: HEADBUTT
+	Lv 28: PSYBEAM
+	
+Hypno:	
+	Evolutions: none
+	Lv 1: CONFUSION
+	Lv 1: POISONPOWDER
+	Lv 1: HYPNOSIS
+	Lv 1: HEADBUTT
+	Lv 29: PSYBEAM
+	Lv 33: MEDITATE
+	Lv 38: DREAM EATER
+	Lv 43: TRI ATTACK
+	Lv 48: PSYWAVE
+	Lv 54: LOVELY KISS
+	
+Krabby:	
+	Evolutions: KINGLER at Level 29
+	Lv 1: BUBBLE
+	Lv 1: LEER
+	Lv 14: VICEGRIP
+	Lv 19: HARDEN
+	Lv 23: BUBBLEBEAM
+	Lv 27: STOMP
+	Lv 31: CONSTRICT
+	
+Kingler:	
+	Evolutions: none
+	Lv 1: VICEGRIP
+	Lv 1: HARDEN
+	Lv 1: BUBBLEBEAM
+	Lv 1: STOMP
+	Lv 33: CONSTRICT
+	Lv 37: DIG
+	Lv 41: CRABHAMMER
+	Lv 47: SWORDS DANCE
+	Lv 53: GUILLOTINE
+	
+Voltorb:	
+	Evolutions: ELECTRODE at Level 30
+	Lv 1: QUICK ATTACK
+	Lv 1: DEFENSE CURL
+	Lv 12: THUNDERSHOCK
+	Lv 16: SWIFT
+	Lv 19: LIGHT SCREEN
+	Lv 22: SELFDESTRUCT
+	Lv 26: SONICBOOM
+	Lv 30: HEADBUTT
+	Lv 34: SCREECH
+	
+Electrode:	
+	Evolutions: none
+	Lv 1: HEADBUTT
+	Lv 1: LIGHT SCREEN
+	Lv 1: SELFDESTRUCT
+	Lv 1: SONICBOOM
+	Lv 30: SKULL BASH
+	Lv 35: SCREECH
+	Lv 39: EXPLOSION
+	Lv 44: THUNDERBOLT
+	Lv 48: GROWTH
+	Lv 53: HYPER BEAM
+	
+Exeggcute:	
+	Evolutions: EXEGGUTOR at Level 36
+	Evolutions: EXEGGUTOR with LEAF STONE
+	Lv 1: HYPNOSIS
+	Lv 1: ABSORB
+	Lv 1: LEECH SEED
+	Lv 14: CONFUSION
+	Lv 19: REFLECT
+	Lv 23: PETAL DANCE
+	Lv 27: STUN SPORE
+	Lv 31: PSYBEAM
+	Lv 35: POISONPOWDER
+	Lv 39: SOLARBEAM
+	
+Exeggutor:	
+	Evolutions: none
+	Lv 1: REFLECT
+	Lv 1: CONFUSION
+	Lv 1: HYPNOSIS
+	Lv 1: PETAL DANCE
+	Lv 20: STOMP
+	Lv 28: PSYBEAM
+	Lv 36: TRI ATTACK
+	Lv 44: SOLARBEAM
+	Lv 52: SLEEP POWDER
+	Lv 60: PSYCHIC
+	
+Cubone:	
+	Evolutions: MAROWAK at Level 31
+	Evolutions: MAROWAK with MOON STONE
+	Lv 1: GROWL
+	Lv 1: RAGE
+	Lv 9: TAIL WHIP
+	Lv 13: BONE CLUB
+	Lv 17: AURORA BEAM
+	Lv 21: FOCUS ENERGY
+	Lv 24: HEADBUTT
+	Lv 27: BONEMERANG
+	Lv 30: ICE PUNCH
+	Lv 33: SKULL BASH
+	
+Marowak:	
+	Evolutions: none
+	Lv 1: TAIL WHIP
+	Lv 1: AURORA BEAM
+	Lv 1: BONE CLUB
+	Lv 1: FOCUS ENERGY
+	Lv 13: HEADBUTT
+	Lv 20: ICE PUNCH
+	Lv 27: BONEMERANG
+	Lv 34: SKULL BASH
+	Lv 41: ICE BEAM
+	Lv 48: FISSURE
+	
+Hitmonlee:	
+	Evolutions: none
+	Lv 1: DOUBLE KICK
+	Lv 1: FOCUS ENERGY
+	Lv 1: QUICK ATTACK
+	Lv 1: MEDITATE
+	Lv 25: ROLLING KICK
+	Lv 29: STOMP
+	Lv 33: SEISMIC TOSS
+	Lv 37: JUMP KICK
+	Lv 41: BARRAGE
+	Lv 45: AGILITY
+	Lv 49: HI JUMP KICK
+	Lv 53: MEGA KICK
+	
+Hitmonchan:	
+	Evolutions: none
+	Lv 1: LOW KICK
+	Lv 1: AGILITY
+	Lv 1: QUICK ATTACK
+	Lv 1: GROWTH
+	Lv 25: COMET PUNCH
+	Lv 29: MEGA PUNCH
+	Lv 33: FIRE PUNCH
+	Lv 37: SUBMISSION
+	Lv 41: THUNDERPUNCH
+	Lv 45: COUNTER
+	Lv 49: ICE PUNCH
+	Lv 53: DIZZY PUNCH
+	
+Lickitung:	
+	Evolutions: none
+	Lv 1: DEFENSE CURL
+	Lv 1: LICK
+	Lv 1: WRAP
+	Lv 16: SUPERSONIC
+	Lv 20: STOMP
+	Lv 25: SCREECH
+	Lv 30: DISABLE
+	Lv 35: BODY SLAM
+	Lv 41: SUBSTITUTE
+	Lv 47: NIGHT SHADE
+	
+Koffing:	
+	Evolutions: WEEZING at Level 35
+	Lv 1: POISONPOWDER
+	Lv 1: TACKLE
+	Lv 1: DEFENSE CURL
+	Lv 14: HAZE
+	Lv 17: POISON GAS
+	Lv 21: SMOKESCREEN
+	Lv 24: SELFDESTRUCT
+	Lv 28: SMOG
+	Lv 32: PSYBEAM
+	Lv 36: FIRE SPIN
+	
+Weezing:	
+	Evolutions: none
+	Lv 1: SMOKESCREEN
+	Lv 1: SMOG
+	Lv 1: SELFDESTRUCT
+	Lv 1: PSYBEAM
+	Lv 38: FIRE SPIN
+	Lv 42: SLUDGE
+	Lv 47: EXPLOSION
+	Lv 51: RECOVER
+	Lv 57: FIRE BLAST
+	
+Rhyhorn:	
+	Evolutions: RHYDON at Level 40
+	Lv 1: SAND-ATTACK
+	Lv 1: HORN ATTACK
+	Lv 1: TAIL WHIP
+	Lv 16: STOMP
+	Lv 20: BONE CLUB
+	Lv 23: ROCK THROW
+	Lv 28: AGILITY
+	Lv 32: TAKE DOWN
+	Lv 37: EARTHQUAKE
+	Lv 40: STRENGTH
+	
+Rhydon:	
+	Evolutions: none
+	Lv 1: TAKE DOWN
+	Lv 1: AGILITY
+	Lv 1: EARTHQUAKE
+	Lv 1: STRENGTH
+	Lv 40: FURY ATTACK
+	Lv 44: HORN DRILL
+	Lv 48: FISSURE
+	Lv 54: EGG BOMB
+	Lv 60: TWINEEDLE
+	
+Chansey:	
+	Evolutions: none
+	Lv 1: POUND
+	Lv 1: TAIL WHIP
+	Lv 1: GROWL
+	Lv 14: DOUBLESLAP
+	Lv 19: DEFENSE CURL
+	Lv 24: METRONOME
+	Lv 29: MINIMIZE
+	Lv 34: TAKE DOWN
+	Lv 39: SOFTBOILED
+	Lv 44: SING
+	Lv 49: LIGHT SCREEN
+	Lv 54: DOUBLE-EDGE
+	
+Tangela:	
+	Evolutions: none
+	Lv 1: WRAP
+	Lv 1: VINE WHIP
+	Lv 1: STUN SPORE
+	Lv 18: STOMP
+	Lv 22: BIND
+	Lv 26: LEECH SEED
+	Lv 30: POISONPOWDER
+	Lv 34: MEGA DRAIN
+	Lv 38: EGG BOMB
+	Lv 42: SLEEP POWDER
+	Lv 46: SOLARBEAM
+	Lv 50: GROWTH
+	
+Kangaskhan:	
+	Evolutions: none
+	Lv 1: RAGE
+	Lv 1: QUICK ATTACK
+	Lv 1: LOW KICK
+	Lv 22: BITE
+	Lv 26: COMET PUNCH
+	Lv 30: LEER
+	Lv 34: MEGA PUNCH
+	Lv 40: SLAM
+	Lv 45: DIZZY PUNCH
+	Lv 49: ROAR
+	Lv 55: MEGA KICK
+	
+Horsea:	
+	Evolutions: SEADRA at Level 32
+	Lv 1: BUBBLE
+	Lv 1: FOCUS ENERGY
+	Lv 11: WATER GUN
+	Lv 14: GUST
+	Lv 19: SMOKESCREEN
+	Lv 24: BUBBLEBEAM
+	Lv 29: LEER
+	Lv 33: WHIRLWIND
+	
+Seadra:	
+	Evolutions: none
+	Lv 1: GUST
+	Lv 1: LEER
+	Lv 1: BUBBLEBEAM
+	Lv 1: SMOKESCREEN
+	Lv 34: WHIRLWIND
+	Lv 38: AURORA BEAM
+	Lv 42: SURF
+	Lv 47: AGILITY
+	Lv 51: DRAGON RAGE
+	
+Goldeen:	
+	Evolutions: SEAKING at Level 22
+	Lv 1: PECK
+	Lv 1: TAIL WHIP
+	Lv 6: SUPERSONIC
+	Lv 10: WATER GUN
+	Lv 14: HORN ATTACK
+	Lv 19: PSYBEAM
+	Lv 23: AGILITY
+	
+Seaking:	
+	Evolutions: none
+	Lv 1: SUPERSONIC
+	Lv 1: WATER GUN
+	Lv 1: HORN ATTACK
+	Lv 1: PSYBEAM
+	Lv 25: AGILITY
+	Lv 29: WATERFALL
+	Lv 34: FURY ATTACK
+	Lv 39: TWINEEDLE
+	Lv 45: HORN DRILL
+	
+Staryu:	
+	Evolutions: STARMIE at Level 35
+	Evolutions: STARMIE with THUNDERSTONE
+	Lv 1: THUNDERSHOCK
+	Lv 1: HARDEN
+	Lv 15: MIST
+	Lv 19: FLASH
+	Lv 23: SONICBOOM
+	Lv 26: SWIFT
+	Lv 29: AURORA BEAM
+	Lv 32: MINIMIZE
+	Lv 35: THUNDERBOLT
+	Lv 38: RECOVER
+	
+Starmie:	
+	Evolutions: none
+	Lv 1: SWIFT
+	Lv 1: AURORA BEAM
+	Lv 1: MINIMIZE
+	Lv 1: SONICBOOM
+	Lv 26: FLASH
+	Lv 33: ICE BEAM
+	Lv 40: RECOVER
+	Lv 47: THUNDER
+	Lv 54: CONFUSE RAY
+	Lv 61: BLIZZARD
+	
+MrMime:	
+	Evolutions: none
+	Lv 1: DOUBLESLAP
+	Lv 1: DEFENSE CURL
+	Lv 1: CONFUSION
+	Lv 20: MIMIC
+	Lv 23: REFLECT
+	Lv 24: LIGHT SCREEN
+	Lv 28: PSYBEAM
+	Lv 32: PETAL DANCE
+	Lv 38: BARRIER
+	Lv 44: SUBSTITUTE
+	Lv 50: PSYWAVE
+	
+Scyther:	
+	Evolutions: none
+	Lv 1: QUICK ATTACK
+	Lv 1: LEER
+	Lv 1: LEECH LIFE
+	Lv 1: AGILITY
+	Lv 24: WING ATTACK
+	Lv 28: SLASH
+	Lv 32: CONSTRICT
+	Lv 36: RAZOR WIND
+	Lv 40: SWORDS DANCE
+	Lv 45: DOUBLE TEAM
+	Lv 50: GUILLOTINE
+	Lv 56: SKY ATTACK
+	
+Jynx:	
+	Evolutions: none
+	Lv 1: DOUBLESLAP
+	Lv 1: CONFUSION
+	Lv 1: LICK
+	Lv 1: MIST
+	Lv 24: HYPNOSIS
+	Lv 27: PSYBEAM
+	Lv 31: BODY SLAM
+	Lv 35: ICE PUNCH
+	Lv 40: LOVELY KISS
+	Lv 45: PSYCHIC
+	Lv 50: MEGA DRAIN
+	Lv 55: BLIZZARD
+	
+Electabuzz:	
+	Evolutions: none
+	Lv 1: QUICK ATTACK
+	Lv 1: THUNDERSHOCK
+	Lv 1: LEER
+	Lv 1: SWIFT
+	Lv 24: ROAR
+	Lv 27: SONICBOOM
+	Lv 31: ROLLING KICK
+	Lv 35: THUNDERPUNCH
+	Lv 40: LIGHT SCREEN
+	Lv 45: THUNDERBOLT
+	Lv 50: KARATE CHOP
+	Lv 55: THUNDER
+	
+Magmar:	
+	Evolutions: none
+	Lv 1: TACKLE
+	Lv 1: EMBER
+	Lv 1: LEER
+	Lv 1: POISONPOWDER
+	Lv 24: SUPERSONIC
+	Lv 27: SMOKESCREEN
+	Lv 31: SMOG
+	Lv 35: FIRE PUNCH
+	Lv 40: ACID ARMOR
+	Lv 45: FLAMETHROWER
+	Lv 50: CONFUSE RAY
+	Lv 55: FIRE BLAST
+	
+Pinsir:	
+	Evolutions: none
+	Lv 1: VICEGRIP
+	Lv 1: HARDEN
+	Lv 1: FOCUS ENERGY
+	Lv 1: ROLLING KICK
+	Lv 24: PIN MISSILE
+	Lv 28: WRAP
+	Lv 32: SEISMIC TOSS
+	Lv 36: SUBMISSION
+	Lv 40: GUILLOTINE
+	Lv 45: SLASH
+	Lv 50: SWORDS DANCE
+	Lv 56: HI JUMP KICK
+	
+Tauros:	
+	Evolutions: none
+	Lv 1: TACKLE
+	Lv 1: TAIL WHIP
+	Lv 1: RAGE
+	Lv 1: HORN ATTACK
+	Lv 26: DOUBLE KICK
+	Lv 30: THRASH
+	Lv 34: REST
+	Lv 39: FURY ATTACK
+	Lv 44: SKULL BASH
+	Lv 49: TWINEEDLE
+	Lv 55: EARTHQUAKE
+	Lv 61: MEGA KICK
+	
+Magikarp:	
+	Evolutions: GYARADOS at Level 20
+	Lv 1: BUBBLE
+	Lv 14: TACKLE
+	Lv 25: BUBBLEBEAM
+	Lv 36: HYDRO PUMP
+	
+Gyarados:	
+	Evolutions: none
+	Lv 1: BUBBLE
+	Lv 1: TACKLE
+	Lv 1: WHIRLWIND
+	Lv 1: BUBBLEBEAM
+	Lv 20: BITE
+	Lv 24: WING ATTACK
+	Lv 29: LEER
+	Lv 34: WATERFALL
+	Lv 38: THRASH
+	Lv 43: SPLASH
+	Lv 48: DRAGON RAGE
+	Lv 53: HYDRO PUMP
+	Lv 60: HYPER BEAM
+	
+Lapras:	
+	Evolutions: none
+	Lv 1: GROWL
+	Lv 1: GUST
+	Lv 1: SING
+	Lv 23: MIST
+	Lv 26: SUPERSONIC
+	Lv 29: SLAM
+	Lv 33: SURF
+	Lv 37: ICE BEAM
+	Lv 42: BODY SLAM
+	Lv 47: DRAGON RAGE
+	Lv 53: CONFUSE RAY
+	Lv 60: BLIZZARD
+	
+Ditto:	
+	Evolutions: none
+	Lv 1: TRANSFORM
+	
+Eevee:	
+	Evolutions: VAPOREON with WATER STONE
+	Evolutions: JOLTEON with THUNDERSTONE
+	Evolutions: FLAREON with FIRE STONE
+	Lv 1: TACKLE
+	Lv 1: TAIL WHIP
+	Lv 1: GROWL
+	Lv 15: QUICK ATTACK
+	Lv 20: SAND-ATTACK
+	Lv 24: BITE
+	Lv 27: GROWTH
+	Lv 30: TAKE DOWN
+	
+Vaporeon:	
+	Evolutions: none
+	Lv 1: WATER GUN
+	Lv 1: GROWL
+	Lv 1: SAND-ATTACK
+	Lv 1: QUICK ATTACK
+	Lv 25: BUBBLEBEAM
+	Lv 29: SWIFT
+	Lv 33: HAZE
+	Lv 37: GROWTH
+	Lv 41: SURF
+	Lv 46: ACID ARMOR
+	Lv 51: SPIKE CANNON
+	Lv 56: HYDRO PUMP
+	
+Jolteon:	
+	Evolutions: none
+	Lv 1: THUNDERSHOCK
+	Lv 1: GROWL
+	Lv 1: SAND-ATTACK
+	Lv 1: QUICK ATTACK
+	Lv 25: SONICBOOM
+	Lv 29: SWIFT
+	Lv 33: DOUBLE KICK
+	Lv 37: GROWTH
+	Lv 41: THUNDERBOLT
+	Lv 46: AGILITY
+	Lv 51: PIN MISSILE
+	Lv 56: THUNDER
+	
+Flareon:	
+	Evolutions: none
+	Lv 1: EMBER
+	Lv 1: GROWL
+	Lv 1: SAND-ATTACK
+	Lv 1: QUICK ATTACK
+	Lv 25: SMOKESCREEN
+	Lv 29: SWIFT
+	Lv 33: SMOG
+	Lv 37: GROWTH
+	Lv 41: FLAMETHROWER
+	Lv 46: SWORDS DANCE
+	Lv 51: COMET PUNCH
+	Lv 56: FIRE BLAST
+	
+Porygon:	
+	Evolutions: none
+	Lv 1: CONFUSION
+	Lv 1: GROWTH
+	Lv 1: THUNDERSHOCK
+	Lv 1: CONVERSION
+	Lv 24: PSYBEAM
+	Lv 27: AGILITY
+	Lv 30: SONICBOOM
+	Lv 33: TRI ATTACK
+	Lv 37: PSYCHIC
+	Lv 41: RECOVER
+	Lv 46: THUNDERBOLT
+	
+Omanyte:	
+	Evolutions: OMASTAR at Level 40
+	Lv 1: WATER GUN
+	Lv 1: HARDEN
+	Lv 1: ROCK THROW
+	Lv 22: BITE
+	Lv 26: WITHDRAW
+	Lv 32: DIG
+	Lv 37: BARRAGE
+	Lv 42: BARRIER
+	
+Omastar:	
+	Evolutions: none
+	Lv 1: BITE
+	Lv 1: DIG
+	Lv 1: BARRAGE
+	Lv 1: WITHDRAW
+	Lv 40: SPIKE CANNON
+	Lv 44: BARRIER
+	Lv 50: EGG BOMB
+	Lv 56: HYDRO PUMP
+	
+Kabuto:	
+	Evolutions: KABUTOPS at Level 40
+	Lv 1: ABSORB
+	Lv 1: SHARPEN
+	Lv 1: ROCK THROW
+	Lv 22: VICEGRIP
+	Lv 26: MEGA DRAIN
+	Lv 31: DIG
+	Lv 37: BARRAGE
+	Lv 42: SWORDS DANCE
+	
+Kabutops:	
+	Evolutions: none
+	Lv 1: VICEGRIP
+	Lv 1: DIG
+	Lv 1: MEGA DRAIN
+	Lv 1: BARRAGE
+	Lv 40: SLASH
+	Lv 44: SWORDS DANCE
+	Lv 50: RAZOR LEAF
+	Lv 56: ROCK SLIDE
+	
+Aerodactyl:	
+	Evolutions: none
+	Lv 1: AGILITY
+	Lv 1: BARRAGE
+	Lv 1: BITE
+	Lv 1: WING ATTACK
+	Lv 31: SUPERSONIC
+	Lv 35: EGG BOMB
+	Lv 39: TAKE DOWN
+	Lv 43: FLY
+	Lv 47: ROAR
+	Lv 51: ROCK SLIDE
+	Lv 55: HYPER BEAM
+	Lv 60: SKY ATTACK
+	
+Snorlax:	
+	Evolutions: none
+	Lv 1: LICK
+	Lv 1: AMNESIA
+	Lv 1: HEADBUTT
+	Lv 1: REST
+	Lv 31: METRONOME
+	Lv 36: BODY SLAM
+	Lv 40: ROAR
+	Lv 45: DOUBLE-EDGE
+	Lv 49: HARDEN
+	Lv 54: HYPER BEAM
+	Lv 61: FISSURE
+	
+Articuno:	
+	Evolutions: none
+	Lv 1: AURORA BEAM
+	Lv 1: WING ATTACK
+	Lv 1: AGILITY
+	Lv 1: TRI ATTACK
+	Lv 51: ICE BEAM
+	Lv 53: RAZOR WIND
+	Lv 56: REFLECT
+	Lv 60: SOFTBOILED
+	Lv 65: BLIZZARD
+	Lv 71: SKY ATTACK
+	
+Zapdos:	
+	Evolutions: none
+	Lv 1: SONICBOOM
+	Lv 1: WING ATTACK
+	Lv 1: AGILITY
+	Lv 1: TRI ATTACK
+	Lv 51: THUNDERBOLT
+	Lv 53: DRILL PECK
+	Lv 56: LIGHT SCREEN
+	Lv 60: SOFTBOILED
+	Lv 65: THUNDER
+	Lv 71: SKY ATTACK
+	
+Moltres:	
+	Evolutions: none
+	Lv 1: SMOKESCREEN
+	Lv 1: WING ATTACK
+	Lv 1: AGILITY
+	Lv 1: TRI ATTACK
+	Lv 51: FLAMETHROWER
+	Lv 53: FURY ATTACK
+	Lv 56: LEER
+	Lv 60: SOFTBOILED
+	Lv 65: FIRE BLAST
+	Lv 71: SKY ATTACK
+	
+Dratini:	
+	Evolutions: DRAGONAIR at Level 28
+	Lv 1: GUST
+	Lv 1: TAIL WHIP
+	Lv 12: QUICK ATTACK
+	Lv 16: GLARE
+	Lv 21: WHIRLWIND
+	Lv 26: WRAP
+	Lv 30: AGILITY
+	
+Dragonair:	
+	Evolutions: DRAGONITE at Level 52
+	Lv 1: QUICK ATTACK
+	Lv 1: GLARE
+	Lv 1: WHIRLWIND
+	Lv 1: WRAP
+	Lv 28: WING ATTACK
+	Lv 33: AGILITY
+	Lv 38: SLAM
+	Lv 43: RAZOR WIND
+	Lv 48: WATERFALL
+	Lv 53: DRAGON RAGE
+	
+Dragonite:	
+	Evolutions: none
+	Lv 1: RAZOR WIND
+	Lv 1: SLAM
+	Lv 1: AGILITY
+	Lv 1: WATERFALL
+	Lv 52: FLY
+	Lv 57: DRAGON RAGE
+	Lv 61: HYPER BEAM
+	Lv 65: SKY ATTACK
+	
+Mewtwo:	
+	Evolutions: none
+	Lv 1: RECOVER
+	Lv 1: SWIFT
+	Lv 1: BARRIER
+	Lv 1: PSYCHIC
+	Lv 71: DISABLE
+	Lv 73: AMNESIA
+	Lv 76: JUMP KICK
+	Lv 80: PSYWAVE
+	
+Mew:	
+	Evolutions: none
+	Lv 1: POUND
+	Lv 1: KINESIS
+	Lv 10: TELEPORT
+	Lv 20: TRANSFORM
+	Lv 30: METRONOME
+	Lv 40: PSYCHIC
+	Lv 50: TRI ATTACK
+	Lv 60: CONVERSION
+	Lv 70: TRANSFORM
+	Lv 80: PSYWAVE
+```
