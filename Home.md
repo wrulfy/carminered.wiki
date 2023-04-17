@@ -18,3 +18,6 @@ These contain detailed information that might be considered a bit spoiler-y, loo
 - **[Learnset and Evos](https://github.com/wrulfy/carminered/wiki/Lv-up-Learnset-and-Evolutions):** List with the pokemon evolution methods as well as their moves by level.
 - **[TM List](https://github.com/wrulfy/carminered/wiki/TM-List):** List of the TMs and HMs in the game, and their locations.
 - **[TM Compatibility](https://github.com/wrulfy/carminered/wiki/TM-Compatibility-Table):** Rather large table, detailing who can learn what TMs and HMs.
+
+#### Wild encounters:
+- **[Grass and Water encounters](https://github.com/wrulfy/carminered/wiki/Locations):** Table with the regular wild encounters, including the nests that the pokedex shows as well as special encounters.
