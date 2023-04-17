@@ -21,3 +21,6 @@ These contain detailed information that might be considered a bit spoiler-y, loo
 
 #### Wild encounters:
 - **[Grass and Water encounters](https://github.com/wrulfy/carminered/wiki/Locations):** Table with the regular wild encounters, including the nests that the pokedex shows as well as special encounters.
+- **[Old Rod table](https://github.com/wrulfy/carminered/wiki/Old-Rod):** Table with the possible encounters of the Old Rod
+- **[Good Rod table](https://github.com/wrulfy/carminered/wiki/Good-Rod):** Table with the possible encounters of the Good Rod
+- **[Super Rod table](https://github.com/wrulfy/carminered/wiki/Super-Rod):** Table with the possible encounters of the Super Rod
