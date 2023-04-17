@@ -1,15 +1,24 @@
-THis covers broadly the locations of Pokemon that can be found over tall grass and surfing.
+This covers broadly the locations of Pokemon that can be found over tall grass and surfing.
 
 Very Common means over 20% encounter rate. Common between 20% and 10%. Rare is less than 10%. Very Rare means just 1%. Other mean other special means, like gifts or trades
 
-It lists first encounters by foot, then the surf encounters. To keep the table from being seven milles wide, this is what the letters after Surf mean:
+It lists first encounters by foot, then the surf encounters. Some explanations regarding encounters:
 
-Surf P: surfing in cities with pond water ( Viridian, Pewter, Cerulean, Celadon, and Fuchsia Cities)
+Mansion: Refers to encounters in the Pokemon Mansion. If no floor is specified, it applies to all floors
 
-Surf C: surfing in coastal cities (Pallet Town, Vermilion City, Cinnabar Island
+Tower: Refers to encounters in the Pokemon Tower. If no floor is specified, it applies to all floors
 
+Seafoam: Refers to encounters in the Seafoam Islands. If no floor is specified, it applies to all floors. For Surf encounters, that means the bottom two floors, as the first three floors have no water.
 
-#|Pokémon|Very Common|Common|Rare|Very Rare|Other Methods
+Safari: Refers to encounters in the Safari Zone. If no area (Center, East, North, West) is specified, it applies to all areas.
+
+Surf Pond: surfing in cities with pond water (Viridian, Pewter, Cerulean, Celadon, and Fuchsia Cities)
+
+Surf Coast: surfing in coastal cities (Pallet Town, Vermilion City, Cinnabar Island)
+
+There's a couple hidden maps, which do not appear in the pokedex because they're keept secret, and the encounters are not reflected in this table.
+
+#|Pokémon|Very Common|Common|Rare|Very Rare|Other
 ---|---|---|---|---|---|---
 001|BULBASAUR|Safari East||||Starter
 002|IVYSAUR|||||
@@ -64,15 +73,15 @@ Surf C: surfing in coastal cities (Pallet Town, Vermilion City, Cinnabar Island
 051|DUGTRIO||Victory Road 1F, 3F||Diglett Cave|
 052|MEOWTH|Route 6|Route 5, 7, 15|Route 4||
 053|PERSIAN||Route 15|||
-054|PSYDUCK|Surf R24|Route 5, 8, Seafoam 1F, Surf R4, 6, Sn|||
+054|PSYDUCK|Surf R24|Route 5, 8, Seafoam 1F, Surf R4, 6, Safari North|||
 055|GOLDUCK|Surf R24|Seafoam B1F-B4F, Surf R23|Surf R4, 6||
 056|MANKEY|Route 5|Route 6, 8, 17, 22|Route 4||
 057|PRIMEAPE||Route 17|||
 058|GROWLITHE||Route 9, 10, Mansion 1F-3F|Route 5||
 059|ARCANINE||Mansion B1F|Mansion 3F|Mansion 2F|
-060|POLIWAG|Surf R22|Route 2, 8, 11, Surf R10, P, Sc|||
-061|POLIWHIRL|Surf P|Surf R8, 10, 22|Route 8, Seafoam 1F-B2F||
-062|POLIWRATH|||Seafoam B3F-B4F, Surf R22, 23, P|Seafoam B1F-B2F|
+060|POLIWAG|Surf R22|Route 2, 8, 11, Surf R10, Pond, Safari Center|||
+061|POLIWHIRL|Surf Pond|Surf R8, 10, 22|Route 8, Seafoam 1F-B2F||
+062|POLIWRATH|||Seafoam B3F-B4F, Surf R22, 23, Pond|Seafoam B1F-B2F|
 063|ABRA||Route 24, 25|||Game Corner
 064|KADABRA||Route 8, Mansion B1F|||
 065|ALAKAZAM|||Mansion B1F||
@@ -89,27 +98,27 @@ Surf C: surfing in coastal cities (Pallet Town, Vermilion City, Cinnabar Island
 076|GOLEM||Victory Road||Seafoam B4F|
 077|PONYTA|Route 16, 17, 18|Route 10, Mansion 1F-2F||Mansion 3F|Trade in Route 11
 078|RAPIDASH||Mansion 3F|Mansion 2F|Mansion 1F|
-079|SLOWPOKE|Surf R10|Route 6, 7, 14, Seafoam 1F|Surf Sw||
+079|SLOWPOKE|Surf R10|Route 6, 7, 14, Seafoam 1F|||
 080|SLOWBRO||Seafoam B1F-B4F, Surf R10, 23|||
 081|MAGNEMITE||Mt Moon B2F, Rock Tunnel|Route 3|Power Plant|Trade in Celadon City
 082|MAGNETON|Power Plant||||Power Plant
 083|FARFETCHD|Safari West||Route 16|Route 11|Trade in Vermilion City
 084|DODUO|Route 16|Route 18|Route 5, 17||
 085|DODRIO|||Route 18|Route 17|
-086|SEEL|Route 12, Surf R12|Surf R13, 19, 20, I|Route 11||
-087|DEWGONG||Surf R12, 21, I|Surf R13, 19, 20||
+086|SEEL|Route 12, Surf R12|Surf R13, 19, 20, Seafoam|Route 11||
+087|DEWGONG||Surf R12, 21, Seafoam|Surf R13, 19, 20||
 088|GRIMER||Pokemon Tower, Mansion 1F|Diglett Cave||
 089|MUK||Mansion 3F, B1F|Mansion 2F||
-090|SHELLDER|Surf C|Route 12, Surf I|||
-091|CLOYSTER||Surf I|Surf C||
+090|SHELLDER|Surf Coast|Route 12, Surf Seafoam|||
+091|CLOYSTER||Surf Seafoam|Surf Coast||
 092|GASTLY|Pokemon Tower 3F-5F|Pokemon Tower 6F-7F|Diglett Cave||
 093|HAUNTER||Pokemon Tower 6F-7F|Pokemon Tower 5F, Mansion B1F|Pokemon Tower 4F|
 094|GENGAR|||Mansion B1F||
 095|ONIX||Victory Road|Rock Tunnel||Game Corner
 096|DROWZEE||Route 7, 11|||
 097|HYPNO||Route 23|Route 7||
-098|KRABBY|Surf R6|Route 6, 12, Seafoam 1F, Surf R11, C|||
-099|KINGLER|Surf R6|Route 13, Seafoam B1F-B2F, Surf R11, C|Seafoam B3F||
+098|KRABBY|Surf R6|Route 6, 12, Seafoam 1F, Surf R11, Coast|||
+099|KINGLER|Surf R6|Route 13, Seafoam B1F-B2F, Surf R11, Coast|Seafoam B3F||
 100|VOLTORB||Route 4, 9, 10|Power Plant||Power Plant
 101|ELECTRODE|Power Plant||||Power Plant
 102|EXEGGCUTE|Route 15|Route 5|Route 23||
@@ -126,12 +135,12 @@ Surf C: surfing in coastal cities (Pallet Town, Vermilion City, Cinnabar Island
 113|CHANSEY|Safari North|||Route 12|
 114|TANGELA|Safari East|Route 21|Route 16||Trade in Cinnabar Island
 115|KANGASKHAN|Safari East||Route 14||Game Corner
-116|HORSEA|Surf R13|Surf R10, 11, 12, 19, 20, S|||
-117|SEADRA||Surf R13, 21, S|Surf R11, 12, 19, 20||
-118|GOLDEEN|Surf R4|Surf R6, 22, 24, P, Se|||Trade in Pewter City
-119|SEAKING|Surf R4|Surf P|Surf R22, 24||
-120|STARYU||Surf R11, P, I|||
-121|STARMIE|Surf R23|Surf R11, C|Surf I||
+116|HORSEA|Surf R13|Surf R10, 11, 12, 19, 20, Safari|||
+117|SEADRA||Surf R13, 21, Safari|Surf R11, 12, 19, 20||
+118|GOLDEEN|Surf R4|Surf R6, 22, 24, Pond, Safari East|||Trade in Pewter City
+119|SEAKING|Surf R4|Surf Pond|Surf R22, 24||
+120|STARYU||Surf R11, Coast, Seafoam|||
+121|STARMIE|Surf R23|Surf R11, Coast|Surf Seafoam||
 122|MR_MIME|Safari North|Route 21||Route 10|Trade in Route 2
 123|SCYTHER||Safari Center|Route 15||
 124|JYNX|Safari West|Seafoam B2F-B4F|Seafoam B1F|Route 7, Seafoam 1F|Trade in Cerulean City
@@ -140,15 +149,15 @@ Surf C: surfing in coastal cities (Pallet Town, Vermilion City, Cinnabar Island
 127|PINSIR||Safari Center|Route 15||Trade in Route 18
 128|TAUROS|Safari West||Route 13||Trade in Cinnabar Island
 129|MAGIKARP||Surf Anywhere|||
-130|GYARADOS||Surf R21, 23, Sw|Surf Sc, Se, Sn|Surf P|
-131|LAPRAS|||Surf I||Gift in Silph Co
+130|GYARADOS||Surf R21, 23, Safari West|Surf Safari Center, East, North|Surf Pond|
+131|LAPRAS|||Surf Seafoam||Gift in Silph Co
 132|DITTO|||||Fuchsia Salesman
 133|EEVEE|Safari Center||||Gift in Celadon City
 134|VAPOREON|||Seafoam B3F-B4F||
 135|JOLTEON|||Power Plant||
 136|FLAREON|||Mansion 3F||
 137|PORYGON||||Mansion B1F|Game Corner
-138|OMANYTE|||Surf IB4F|Surf IB3F|Revive Fossil
+138|OMANYTE|||Surf Seafoam B4F|Surf Seafoam B3F|Revive Fossil
 139|OMASTAR|||||
 140|KABUTO|||Seafoam B4F|Seafoam B3F|Revive Fossil
 141|KABUTOPS|||||
@@ -157,8 +166,8 @@ Surf C: surfing in coastal cities (Pallet Town, Vermilion City, Cinnabar Island
 144|ARTICUNO|||||Seafoam Islands B4F
 145|ZAPDOS|||||Power Plant
 146|MOLTRES|||||Pokemon Mansion 3F
-147|DRATINI|Surf S||||Game Corner
-148|DRAGONAIR||Surf Sw|Surf Sc, Se, Sn||
+147|DRATINI|Surf Safari||||Game Corner
+148|DRAGONAIR||Surf Safari West|Surf Safari Center, East, North||
 149|DRAGONITE|||||
 150|MEWTWO|||||???
 151|MEW|||||???
