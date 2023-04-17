@@ -3,9 +3,12 @@
 - **Improved wild encounters:** Wild encounters have been overhauled to bring much more variety across the game. No more areas being populated with a single pokemon species.
 - **Improved learnsets:** New learnsets, giving STAB and better moves to pretty much all pokemon, as well as some coverage based on more recent learnsets
 - **Repruposed useless moves into useful moves:** A lot of old moves that had zero use had been repruposed into completely different moves to give all types a backbone amount of moves. This also covers buffs to a lot of old moves.
+- **Improved move animations:** A lot of move have improved animations, and some of them are completely different.
+- **Better experience system:** Switching pokemon in battle doesn't halve experience any more. This also makes the Exp. All a useful item, as it makes experience gain work like it does in modern games. 
+- **Play the game in technicolor:** Colorful custom palettes have been made for the enviroment, and Pokemon use Yellow's vibrant palettes. All you need to do is play in Super Game Boy mode. Some pokemon even use more fitting color palettes.
 - **Every pokemon is obtainable:** All pokemon are catchable, even Mew, without needing to resort to glitches.
 - **New and improved boss battles:** Some Gym leaders and Elite four members use diferent types, and they have better and custom movesets as you progress in the game.
-- **Improved trainer battles:** Enemy trainers carry better and more pokemon as you progress in the game. A few of them might even have custom moves!
+- **Improved trainer battles:** Enemy trainers carry better and more pokemon as you progress in the game. A few of them might even have custom moves.
 - **Remixed Dungeons:** A lot of the dungeons have been remade fresh, so you have to figure the way out like if they were new. But dont expect anything too crazy.
 - **Improved maps:** A lot of maps have been modified to make them more interesting, more decorated, or make them feel more fresh.
 - **New Areas to explore:** There has been added a few additional maps to find and explore
@@ -16,5 +19,7 @@
 - **Item rebalance:** A handful of items have been rebalanced, like Hyper potions healing a more moderate amount, Super repels not being objetively better than Max Repels. If you've ever heard about Great Balls being better than Ultra Balls, that doesn't apply here, for sure.
 - **Modified Marts:** some items like Ether and Elixir are now purchaseable. Also, you can get stuff like more PP UPs if you're really commited to spend your cash.
 - **More useful Rods:** The old rod isn't just Magikarp simulator anymore. The good rod has more stuff to bite depending on where you fish.
+- **Custom dialogues:** A lot of NPC dialogue has been revisited and altered to fit the gameplay. You can get lots of tips and information by talking to NPCs and trainers.
+
 
 
