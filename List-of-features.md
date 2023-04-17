@@ -5,7 +5,7 @@
 - **Improved learnsets:** New learnsets, giving STAB and better moves to pretty much all pokemon, as well as some coverage based on more recent learnsets
 - **Repruposed useless moves into useful moves:** A lot of old moves that had zero use had been repruposed into completely different moves to give all types a backbone amount of moves. This also covers buffs to a lot of old moves.
 - **Improved move animations:** A lot of move have improved animations, and some of them are completely different.
-- **Better experience system:** Switching pokemon in battle doesn't halve experience any more. This also makes the Exp. All a useful item, as it makes experience gain work like it does in modern games. 
+- **Better experience system:** Switching pokemon in battle doesn't halve experience any more. This also makes the Exp. All a useful item, as it makes experience gain work like it does in modern games after obtaining the Exp. Share
 - **Play the game in technicolor:** Colorful custom palettes have been made for the enviroment, and Pokemon use Yellow's vibrant palettes. All you need to do is play in Super Game Boy mode. Some pokemon even use more fitting color palettes.
 - **Every pokemon is obtainable:** All pokemon are catchable, even Mew, without needing to resort to glitches.
 - **New and improved boss battles:** Some Gym leaders and Elite four members use diferent types, and they have better and custom movesets as you progress in the game.
