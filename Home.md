@@ -5,6 +5,7 @@ This is basically where I'll put most of the documentation as to not make it dis
 
 ## Information Pages:
 These contain general information that can give a broad idea about the game, spoilers will be indicated if any.
+- **[Feature List](https://github.com/wrulfy/carminered/wiki/List-of-features):** Detailed list of almost all the features Carmine Red has to offer.
 - **[Type Chart](https://github.com/wrulfy/carminered/wiki/Type-Chart):** Type Chart with the new matchups.
 - **[Type Changes](https://github.com/wrulfy/carminered/wiki/Type-Changes):** Lists the pokemon that got type changes and what type(s) are now.
 - **[Nuzlocke Information](https://github.com/wrulfy/carminered/wiki/Nuzlocke-Information):** Relevant information for Nuzlockers.
