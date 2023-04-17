@@ -9,7 +9,7 @@ Surf P: surfing in cities with pond water ( Viridian, Pewter, Cerulean, Celadon,
 Surf C: surfing in coastal cities (Pallet Town, Vermilion City, Cinnabar Island
 
 
-#|Pokémon|Very Common|Common|Rare|Very Rare|Other Methods
+#|Pokémon|Very Common|Common|Rare|Very Rare|Other
 ---|---|---|---|---|---|---
 001|BULBASAUR|Safari East||||Starter
 002|IVYSAUR|||||
