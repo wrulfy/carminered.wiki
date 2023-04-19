@@ -1,6 +1,7 @@
 - **New types for a lot of pokemon:** Almost a third of the original pokemon had undergo some type change compared to the original games.
 - **Updated base stats:** Over three quarters of all pokemon had their stat changed in some way, almost all of them positive, and some of them just rebalanced.
 - **Modified Type Matchup:** Some type interactions have been modified compared to the base game.
+- **Modified Experience Groups:** Some pokemon have moved to a different experience group, based on their strength. There's also a new experience group added, with a handful of Pokemon moved there.
 - **Improved wild encounters:** Wild encounters have been overhauled to bring much more variety across the game. No more areas being populated with a single pokemon species. And pretty much all water have wild encounters, not just a couple of routes.
 - **Improved learnsets:** New learnsets, giving STAB and better moves to pretty much all pokemon, as well as some coverage based on more recent learnsets
 - **Repruposed useless moves into useful moves:** A lot of old moves that had zero use had been repruposed into completely different moves to give all types a backbone amount of moves. This also covers buffs to a lot of old moves.
