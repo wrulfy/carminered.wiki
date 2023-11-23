@@ -4,9 +4,9 @@ Common means is a 50% chance of fishing, and Uncommon is a 25%.
 
 #|Common|Uncommon|Uncommon|Where
 ---|---|---|---|---
-1|GOLDEEN|POLIWAG|SLOWPOKE|Pewter City, Cerulean City, Route 4
+1|GOLDEEN|POLIWAG|SLOWPOKE|Pewter City, Cerulean City, Route 24
 2|POLIWAG|PSYDUCK|GOLDEEN|Viridian City, Route 22
-3|PSYDUCK|KRABBY|GOLDEEN|Route 24, Route 6
+3|PSYDUCK|KRABBY|GOLDEEN|Route 4, Route 6
 4|KRABBY|SHELLDER|STARYU|Vermilion City, Route 19, Route 20
 5|SLOWPOKE|POLIWAG|STARYU|Celadon City, Fuchsia City, Route 10
 6|TENTACOOL|SEEL|HORSEA|Pallet town, Cinnabar Island, Route 21
