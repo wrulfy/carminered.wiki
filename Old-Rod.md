@@ -4,9 +4,9 @@ Very Common means is a 75% chance of fishing, and Uncommon is a 25%.
 
 #|Very Common|Uncommon|Where
 ---|---|---|---
-1|GOLDEEN|MAGIKARP|Pewter City, Cerulean City, Route 4
+1|GOLDEEN|MAGIKARP|Pewter City, Cerulean City, Route 24
 2|MAGIKARP|POLIWAG|Viridian City, Route 22
-3|MAGIKARP|PSYDUCK|Route 24, Route 6
+3|MAGIKARP|PSYDUCK|Route 4, Route 6
 4|MAGIKARP|KRABBY|Vermilion City, Route 19, Route 20
 5|MAGIKARP|SLOWPOKE|Celadon City, Fuchsia City, Route 10
 6|MAGIKARP|TENTACOOL|Pallet town, Cinnabar Island, Route 21
