@@ -19,7 +19,7 @@ Koga|Level 43
 Sabrina|Level 49
 Blaine|Level 55
 Giovanni|Level 60
-Elite 4|Lv63/65/67/69/72
+Elite 4|Lv65/67/69/71/75
 
-If your cap for the E4 is the max level of the 4th member, in that case that would be lance at lv69.
+If your cap for the E4 is the max level of the 4th member, in that case that would be lance at lv71.
 
