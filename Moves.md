@@ -107,7 +107,7 @@ RECOVER|NORMAL|0|100|15|Self-regenerates to recover HP|Recovers 50% HP
 REFLECT|PSYCHIC|0|100|20|Raises a reflector that softens physical blows|Halves the physical damage taken by the user
 REST|PSYCHIC|0|100|10|Takes a short nap to fully recover HP|Recovers 50% HP
 ROAR|DRAGON|0|85|20|Terrifying cry that intimidates the opponent|Sharply lowers Defense
-ROCK SLIDE|ROCK|120|85|5|Hurls a powerful avalanche of boulders|None
+ROCK SLIDE|ROCK|120|85|5|Hurls a powerful avalanche of boulders|10% of flinching
 ROCK THROW|ROCK|40|100|30|Basic ROCK attack by dropping stones|None
 ROLLING KICK|FIGHTING|65|100|20|Roundhouse kick that causes flinches|30% of flinching
 SAND-ATTACK|GROUND|20|100|40|throws sand to the opponent for a bit of damage|33% of lowering Accuracy
