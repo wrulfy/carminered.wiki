@@ -22,6 +22,8 @@
 - **Modified Marts:** some items like Ether and Elixir are now purchaseable. Also, you can get stuff like more PP UPs if you're really commited to spend your cash.
 - **More useful Rods:** The old rod isn't just Magikarp simulator anymore. The good rod has more stuff to bite depending on where you fish.
 - **Custom dialogues:** A lot of NPC dialogue has been revisited and altered to fit the gameplay. You can get lots of tips and information by talking to NPCs and trainers.
+- **Gym Rematches:** After you obtain all the badges, you can rematch the Gym Leaders again. (Except Giovanni since he goes away)
+- **Faster movement:** You can press B to walk faster at any moment, and biking and surfing is faster as well.
 
 
 
